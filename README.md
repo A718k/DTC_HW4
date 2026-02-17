@@ -1,15 +1,19 @@
-Welcome to your new dbt project!
+#Module 4 Homework: Analytics Engineering with dbt
 
-### Using the starter project
+For this homework, I used the dbt project in 04-analytics-engineering/taxi_rides_ny/ to transform NYC taxi data and answer questions.
 
-Try running the following commands:
-- dbt run
-- dbt test
+What I did
 
+Questions 1–2: Answered theoretically.
 
-### Resources:
-- Learn more about dbt [in the docs](https://docs.getdbt.com/docs/introduction)
-- Check out [Discourse](https://discourse.getdbt.com/) for commonly asked questions and answers
-- Join the [chat](https://community.getdbt.com/) on Slack for live discussions and support
-- Find [dbt events](https://events.getdbt.com) near you
-- Check out [the blog](https://blog.getdbt.com/) for the latest news on dbt's development and best practices
+Questions 3–5:
+
+Created small SQL models in marts to calculate counts, revenue, and trip totals.
+
+Question 6:
+
+Added fhv_ingestion.py to load FHV trip data for 2019.
+
+Created staging model stg_fhv_tripdata: filtered out rows with dispatching_base_num IS NULL and renamed columns to match project conventions.
+
+Created additional marts model to answer downstream FHV question.
