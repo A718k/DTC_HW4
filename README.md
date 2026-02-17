@@ -1,4 +1,4 @@
-#Module 4 Homework: Analytics Engineering with dbt
+# Module 4 Homework: Analytics Engineering with dbt
 
 For this homework, I used the dbt project in 04-analytics-engineering/taxi_rides_ny/ to transform NYC taxi data and answer questions.
 
