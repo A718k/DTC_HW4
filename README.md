@@ -4,7 +4,13 @@ For this homework, I used the dbt project in 04-analytics-engineering/taxi_rides
 
 What I did
 
-Questions 1–2: Answered theoretically.
+Question 1 (Lineage/Execution):
+
+Running dbt run --select int_trips_unioned builds the model and all its upstream dependencies.
+
+Question 2 (Tests):
+
+If a new payment_type value appears, dbt test --select fct_trips fails the test, showing a data quality issue.
 
 Questions 3–5:
 
